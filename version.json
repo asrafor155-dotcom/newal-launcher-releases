@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "4.8",
-  "apkUrl": "https://raw.githubusercontent.com/asrafor155-dotcom/newal-launcher-releases/main/newal-launcher-v28.apk.b64",
+  "versionCode": 29,
+  "versionName": "4.9",
+  "apkUrl": "https://raw.githubusercontent.com/asrafor155-dotcom/newal-launcher-releases/main/newal-launcher-v29.apk.b64",
   "encoding": "base64",
   "size": 1073933,
-  "sha256": "4b83d1c4dee5e1b9008ccc3c5b5c066f7f73312e919d49baee3746eddea54cd5"
+  "sha256": "2bb0bccb19321cbf6ad52884a75de6db41de6642ee35bd9833fe886584011be1"
 }
